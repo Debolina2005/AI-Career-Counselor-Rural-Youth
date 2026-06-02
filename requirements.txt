@@ -1,0 +1,6 @@
+docling
+streamlit
+faiss-cpu
+sentence-transformers
+numpy
+pandas

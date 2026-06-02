@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+
+career_index.faiss
+chunks.pkl
+
+.env
+.vscode/
+
+.DS_Store
