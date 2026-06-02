@@ -1,0 +1,14 @@
+This project is developed for educational and research purposes.
+
+
+---
+
+**AI Career Counselor for Rural Youth | Python, FAISS, Streamlit, NLP**
+
+- Developed an AI-powered career guidance platform for rural students using Retrieval-Augmented Generation (RAG) concepts.
+- Built a PDF ingestion pipeline with OCR support to extract information from government schemes, scholarships, and career guidance documents.
+- Implemented semantic search using Sentence Transformers and FAISS vector database for efficient information retrieval.
+- Designed an interactive Streamlit web application that provides career recommendations based on educational background and interests.
+- Integrated document chunking, embedding generation, and vector indexing to enable context-aware guidance.
+
+**Technologies:** Python, Streamlit, FAISS, Sentence Transformers, LangChain, RapidOCR, NLP.
